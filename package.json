@@ -1,0 +1,12 @@
+{
+  "name": "cineforge-studio",
+  "version": "0.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node tests/compiler.test.cjs && node tests/director.test.cjs"
+  }
+}
