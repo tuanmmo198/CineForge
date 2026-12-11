@@ -1,8 +1,25 @@
-# CineForge · Script-to-Film Studio
+# CineForge — AI Video Generator & Text-to-Animation Studio
 
-**An experimental autonomous animation pipeline built with ChatGPT.**
+**An experimental, self-hosted AI filmmaking tool built with ChatGPT. Turn a screenplay into a storyboard, procedural 2D animation and a video preview.**
+
+![GitHub stars](https://img.shields.io/github/stars/tuanmmo198/CineForge?style=flat-square) ![Version](https://img.shields.io/badge/version-0.2.0-20b2aa?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-Canvas-F7DF1E?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-Responses_API-412991?style=flat-square)
+
+**Write the story. Let CineForge make the movie.**
+
+Looking for a script-to-video tool, AI storyboard generator, cartoon video maker or a code-driven alternative to generative video? CineForge explores a different approach: AI plans the scenes, and a procedural animation engine draws the frames. Run the offline demo without an API key, or configure the optional OpenAI API director.
+
+If this project is useful or you want to follow its development, consider giving it a ⭐ on GitHub. Issues, feedback and contributions are welcome.
 
 ![CineForge production pipeline](docs/pipeline.svg)
+
+## Features at a glance
+
+- AI script-to-video planning with the optional ChatGPT Director
+- Automatic storyboard generation from text
+- Editable scene JSON, video timeline and cinematic camera framing
+- Programmatically drawn 2D cartoon characters and articulated animation
+- Local browser preview, PNG frames and silent WebM export
+- English and Vietnamese screenplay input; no external image assets required
 
 ## The vision
 
@@ -36,7 +53,7 @@ Download or clone this repository and open `index.html` in a modern desktop brow
 
 ```mermaid
 flowchart TD
- A[Screenplay] --> B[Director: ChatGPT planned / offline compiler today]
+ A[Screenplay] --> B[Director: OpenAI API or offline compiler]
  B --> C[Validated scene contract]
  C --> D[Asset and character registry]
  C --> E[Timeline and camera]
@@ -78,3 +95,13 @@ flowchart TD
 This is an early prototype, not a finished autonomous film generator. Offline mode uses heuristics; API mode uses model inference when configured. Scenes reuse a demo environment and character; the current video export is silent WebM and records in real time. Advanced character generation, audio, physics and MP4 remain future work.
 
 Developed with **ChatGPT** as a coding and creative collaborator.
+
+## Frequently asked questions
+
+**Can CineForge generate videos from text?** Yes, the prototype turns short script beats into an animated preview and exports silent WebM using a reusable character and environment.
+
+**Is an AI subscription required?** No for the offline compiler. The optional AI director requires an OpenAI API key and may incur usage charges.
+
+**Is it an alternative to text-to-video diffusion models?** It is an experimental code-driven approach, not a photorealistic video model. Animation remains structured and editable.
+
+**Can I create a full animated movie?** That is the long-term goal. Current capabilities and limitations are documented above.
