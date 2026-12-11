@@ -12,6 +12,23 @@ If this project is useful or you want to follow its development, consider giving
 
 ![CineForge production pipeline](docs/pipeline.svg)
 
+## Preview: The Haunted Village
+
+These three stills are exported from the existing engine drawing commands using an SVG adapter, not AI-generated concept art.
+
+| Wide shot | Medium shot | Close shot |
+|---|---|---|
+| ![Wide camera frame](docs/demo-shot-1.svg) | ![Medium camera frame](docs/demo-shot-2.svg) | ![Close camera frame](docs/demo-shot-3.svg) |
+
+### Quick start (offline, no API key)
+
+```bash
+git clone https://github.com/tuanmmo198/CineForge.git
+cd CineForge
+```
+
+Open `index.html` in a modern browser. Try the screenplay in [examples/haunted-village.txt](examples/haunted-village.txt), generate the storyboard, press Play, and export a silent WebM clip. For development, run `npm test` with Node.js 20+.
+
 ## Features at a glance
 
 - AI script-to-video planning with the optional ChatGPT Director
@@ -105,3 +122,7 @@ Developed with **ChatGPT** as a coding and creative collaborator.
 **Is it an alternative to text-to-video diffusion models?** It is an experimental code-driven approach, not a photorealistic video model. Animation remains structured and editable.
 
 **Can I create a full animated movie?** That is the long-term goal. Current capabilities and limitations are documented above.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for starter tasks and [CHANGELOG.md](CHANGELOG.md) for release history. Security guidance is in [SECURITY.md](SECURITY.md).
