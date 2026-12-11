@@ -10,6 +10,10 @@ Looking for a script-to-video tool, AI storyboard generator, cartoon video maker
 
 If this project is useful or you want to follow its development, consider giving it a ⭐ on GitHub. Issues, feedback and contributions are welcome.
 
+![12-second procedural animation demo](docs/demo.gif)
+
+*Animated preview: 96 sampled frames rendered from the current engine via the SVG adapter, encoded as a looping GIF. No generated images or video models.*
+
 ![CineForge production pipeline](docs/pipeline.svg)
 
 ## Preview: The Haunted Village
